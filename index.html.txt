@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Catálogo Moda 2026</title>
+
+  <!-- Estas son las etiquetas que hacen que WhatsApp muestre imagen grande -->
+  <meta property="og:title" content="Catálogo Moda 2026">
+  <meta property="og:description" content="Descubre la nueva colección disponible ahora.">
+  <meta property="og:image" content="https://tucuenta.github.io/moda2026/portada.jpg">
+  <meta property="og:url" content="https://tucuenta.github.io/moda2026/">
+  <meta property="og:type" content="website">
+
+</head>
+
+<body style="text-align:center; font-family: Arial;">
+
+  <h1>Catálogo Moda 2026</h1>
+
+  <img src="portada.jpg" width="300">
+
+  <br><br>
+
+  <a href="https://drive.google.com/XXXXX" target="_blank"
+     style="padding:15px 25px; background:black; color:white; text-decoration:none; border-radius:8px;">
+     VER CATÁLOGO
+  </a>
+
+</body>
+</html>
